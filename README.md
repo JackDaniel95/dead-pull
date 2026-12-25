@@ -6,7 +6,8 @@ A fast first-person sniper game for Windows. Kill with the rifle, then get pulle
 
 1. Download the launcher: **[DeadPullLauncher.exe](https://github.com/JackDaniel95/dead-pull/releases/latest/download/DeadPullLauncher.exe)**
 2. Windows may say "Windows protected your PC", because the file is new and not from a big company. Choose **More info**, then **Run anyway**.
-3. Press **Install**, then **Play**. The launcher keeps the game up to date by itself.
+3. Type or paste your **invite code**. You get it from the person who invited you; the game cannot be downloaded without one. The launcher asks only once.
+4. Press **Install**, then **Play**. The launcher keeps the game up to date by itself.
 
 ## Play with friends
 
