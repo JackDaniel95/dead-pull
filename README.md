@@ -10,6 +10,6 @@ A fast first-person sniper game for Windows. Kill with the rifle, then get pulle
 
 ## Play with friends
 
-Start Steam and sign in, then open the game. One of you presses **Open a room and invite friends**. The others open the game too and press **Join**. You have to be friends on Steam. Steam shows the game as "Spacewar" for now.
+Start Steam and sign in, then open the game. One of you presses **Open a room and invite friends**. The others open the game too and press **Join** next to your name, under "Play with friends online". You have to be friends on Steam. Steam shows the game as "Spacewar" for now.
 
-This is a hobby project in progress.
+This is a hobby project in progress. It is made with Unreal Engine; see [the notices](THIRD_PARTY_NOTICES.txt) for the software by others inside it.

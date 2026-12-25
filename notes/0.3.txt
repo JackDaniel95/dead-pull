@@ -1,0 +1,4 @@
+- Play online with friends, through Steam.
+- Open a room, invite friends, pick the finished station or the grey boxes, and start.
+- Up to 4 players on one side against the bots.
+- Start Steam first and sign in. Steam shows the game as "Spacewar" for now.
